@@ -1,0 +1,248 @@
+.profile-container {
+    padding-top: 24px;
+    padding-bottom: 60px;
+}
+
+.profile-header {
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    margin-bottom: 32px;
+}
+
+.profile-cover {
+    height: 200px;
+    background: linear-gradient(120deg, var(--primary) 0%, var(--secondary) 100%);
+    position: relative;
+}
+
+.profile-info-wrapper {
+    padding: 0 32px 32px;
+    display: flex;
+    gap: 24px;
+    align-items: flex-end;
+    margin-top: -50px;
+}
+
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 4px solid var(--surface);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--primary);
+    z-index: 10;
+}
+
+.profile-details {
+    flex: 1;
+    padding-bottom: 8px;
+}
+
+.profile-title-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.profile-title-row h1 {
+    font-size: 2rem;
+    color: var(--text-main);
+    line-height: 1;
+}
+
+.buyer-badge {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--secondary-hover);
+}
+
+.seller-badge {
+    background: rgba(79, 70, 229, 0.1);
+    color: var(--primary);
+}
+
+.profile-meta {
+    display: flex;
+    gap: 24px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.profile-meta span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.profile-actions {
+    padding-bottom: 8px;
+}
+
+/* Content Layout */
+.profile-content {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.profile-sidebar {
+    padding: 24px;
+}
+
+.profile-sidebar h3 {
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+    color: var(--text-main);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 8px;
+}
+
+.bio-text {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.stat-card {
+    background: var(--bg-color);
+    padding: 16px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+
+.stat-card h4 {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+/* Main Content */
+.profile-main {
+    padding: 24px;
+}
+
+.tab-header {
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 24px;
+}
+
+.active-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--primary);
+    color: var(--primary);
+    font-size: 1.1rem;
+}
+
+.seller-listings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.listing-card {
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    transition: transform 0.2s;
+    background: var(--bg-color);
+}
+
+.listing-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+}
+
+.listing-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.listing-info {
+    padding: 12px;
+}
+
+.truncate {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    color: var(--text-main);
+}
+
+.listing-price {
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.condition-sm {
+    font-size: 0.75rem;
+    padding: 2px 8px;
+    border-radius: 12px;
+    background: var(--surface);
+    border: 1px solid var(--border-color);
+}
+
+.condition-sm.new {
+    color: var(--secondary-hover);
+}
+
+.condition-sm.used {
+    color: var(--primary);
+}
+
+.empty-state {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 40px 20px;
+}
+
+@media (max-width: 900px) {
+    .profile-info-wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-top: -60px;
+    }
+
+    .profile-title-row {
+        flex-direction: column;
+    }
+
+    .profile-meta {
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 16px;
+    }
+
+    .profile-content {
+        grid-template-columns: 1fr;
+    }
+}

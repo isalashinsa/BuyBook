@@ -1,0 +1,145 @@
+.about-container {
+    padding-top: 24px;
+    padding-bottom: 60px;
+    max-width: 800px;
+}
+
+.about-header {
+    margin-bottom: 24px;
+}
+
+.about-content {
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.about-brand {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.logo-large {
+    width: 96px;
+    height: 96px;
+    background: rgba(79, 70, 229, 0.1);
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.about-brand h1 {
+    font-size: 2.5rem;
+    color: var(--text-main);
+}
+
+.primary-badge {
+    background: var(--primary);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.about-section h2 {
+    font-size: 1.5rem;
+    color: var(--text-main);
+    margin-bottom: 16px;
+    border-bottom: 2px solid rgba(79, 70, 229, 0.1);
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+.about-section p {
+    color: var(--text-muted);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.contact-subtitle {
+    margin-bottom: 24px;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    border-radius: var(--border-radius-lg);
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    transition: all 0.2s ease;
+    color: var(--text-main);
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.contact-card.whatsapp {
+    color: #25D366;
+}
+
+.contact-card.whatsapp:hover {
+    border-color: #25D366;
+    background: rgba(37, 211, 102, 0.05);
+}
+
+.contact-card.email {
+    color: var(--primary);
+}
+
+.contact-card.email:hover {
+    border-color: var(--primary);
+    background: rgba(79, 70, 229, 0.05);
+}
+
+.contact-card.instagram {
+    color: #E1306C;
+}
+
+.contact-card.instagram:hover {
+    border-color: #E1306C;
+    background: rgba(225, 48, 108, 0.05);
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-info span {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.contact-info strong {
+    font-size: 1.1rem;
+    color: var(--text-main);
+}
+
+@media (max-width: 600px) {
+    .about-content {
+        padding: 32px 20px;
+    }
+
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+}
